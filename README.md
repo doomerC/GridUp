@@ -214,3 +214,7 @@ local app sc/
   edit modal, leaderboard tabs, rewards/certificate, notifications and the create-post flow.
 - No console errors; only React Router v7 future-flag warnings.
 - Video files and thumbnails return HTTP 200 from the dev server and play in the app.
+
+## License
+
+MIT License - Copyright (c) 2026 Nada Bennour. See [LICENSE](LICENSE).
